@@ -1,0 +1,3 @@
+{'id': '1001', 'name': '45', 'englist': 65, 'python': '65', 'java': '652', 'english': '486'}
+{'id': '1002', 'name': '41', 'englist': 665, 'python': '656', 'java': '655', 'english': '6'}
+{'id': '1003', 'name': '44', 'englist': 655, 'python': '625', 'java': '65', 'english': '65'}
